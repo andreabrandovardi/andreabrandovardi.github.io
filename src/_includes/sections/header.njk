@@ -1,0 +1,16 @@
+{% from "components/navigation.njk" import links %}
+<header class="fixed inset-x-0 top-0 z-40 bg-ink backdrop-blur">
+  <div class="container-wide flex items-center justify-between py-5">
+    <a href="/" class="text-2xl font-bold uppercase tracking-widest">{{ site.name }}</a>
+
+    <nav class="hidden md:block" aria-label="Principale">
+      <ul class="flex gap-8">{{ links(navigation, page.url) }}</ul>
+    </nav>
+
+    <button id="menu-toggle" type="button" class="nav-link md:hidden" aria-expanded="false" aria-controls="mobile-menu">Menu</button>
+  </div>
+
+  <nav id="mobile-menu" class="hidden border-t border-line md:hidden" aria-label="Principale (mobile)">
+    <ul class="container-wide flex flex-col gap-4 py-6">{{ links(navigation, page.url, "nav-link text-base") }}</ul>
+  </nav>
+</header>

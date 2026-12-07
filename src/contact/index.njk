@@ -1,0 +1,16 @@
+---
+layout: layouts/page.njk
+title: Contacts
+heading: Contacts
+permalink: /contact/
+---
+{% from "components/lists.njk" import definitions %}
+
+{% set rows = [
+  { label: "Email", value: site.email, href: "mailto:" + site.email },
+  { label: "Telefono", value: site.phone, href: "tel:" + (site.phone | replace(" ", "")) },
+  { label: "Social", links: socials }
+] %}
+
+<p class="mb-10 max-w-prose text-paper/80">{{ site.availability }}</p>
+<div class="max-w-xl">{{ definitions(rows, "text-base") }}</div>

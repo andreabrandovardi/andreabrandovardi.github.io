@@ -1,0 +1,8 @@
+---
+layout: layouts/page.njk
+title: Showreel
+permalink: /showreel/
+---
+{% from "components/media.njk" import frame %}
+
+{{ frame(site.showreelVimeoId, "Showreel " + site.name, null, "Showreel non ancora collegato (imposta showreelVimeoId in src/_data/site.js)") }}

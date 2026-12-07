@@ -1,0 +1,8 @@
+{# Precedente / tutti / successivo. prev e next = { href, label } oppure vuoti #}
+{% macro pager(prev, next, allHref="/", allLabel="tutti i lavori") -%}
+<nav class="mt-16 flex justify-between border-t border-line pt-6 text-sm" aria-label="Altri lavori">
+  {% if prev %}<a class="nav-link" href="{{ prev.href }}">← {{ prev.label }}</a>{% else %}<span></span>{% endif %}
+  <a class="nav-link" href="{{ allHref }}">{{ allLabel }}</a>
+  {% if next %}<a class="nav-link" href="{{ next.href }}">{{ next.label }} →</a>{% else %}<span></span>{% endif %}
+</nav>
+{%- endmacro %}

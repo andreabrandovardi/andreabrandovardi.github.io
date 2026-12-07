@@ -1,0 +1,7 @@
+{# Elenco link del menu. Una sola definizione, usata da desktop e mobile. #}
+{% macro links(items, currentUrl, linkClass="nav-link") -%}
+{% for item in items %}
+  {% set active = (currentUrl == item.url) or (item.section and item.section in currentUrl) %}
+  <li><a class="{{ linkClass }}" href="{{ item.url }}"{% if active %} aria-current="page"{% endif %}>{{ item.label }}</a></li>
+{% endfor %}
+{%- endmacro %}

@@ -1,0 +1,17 @@
+---
+layout: layouts/page.njk
+title: About me
+heading: About me
+permalink: /about/
+---
+{% from "components/lists.njk" import simpleList %}
+
+<div class="grid gap-12 md:grid-cols-3">
+  <div class="text-flow md:col-span-2">
+    {% for p in about.paragraphs %}<p>{{ p }}</p>{% endfor %}
+  </div>
+  <div class="space-y-10 text-sm">
+    {{ simpleList("Services", about.services) }}
+    {# {{ simpleList("Clienti", about.clients) }} #}
+  </div>
+</div>

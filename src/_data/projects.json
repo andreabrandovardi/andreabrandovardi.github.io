@@ -1,0 +1,182 @@
+[
+  {
+    "slug": "progetto-uno",
+    "title": "Progetto Uno",
+    "client": "Brand A",
+    "category": "Commercial",
+    "year": 2026,
+    "role": "Colorist",
+    "vimeoId": "",
+    "thumb": "",
+    "hue": [
+      195,
+      20
+    ],
+    "description": "Descrizione breve del progetto: l'idea di look, le difficoltà, il risultato.",
+    "credits": [
+      {
+        "label": "Regia",
+        "value": "Nome Cognome"
+      },
+      {
+        "label": "Fotografia",
+        "value": "Nome Cognome"
+      },
+      {
+        "label": "Produzione",
+        "value": "Casa di produzione"
+      }
+    ]
+  },
+  {
+    "slug": "progetto-due",
+    "title": "Progetto Due",
+    "client": "Brand B",
+    "category": "Fashion",
+    "year": 2026,
+    "role": "Colorist",
+    "vimeoId": "",
+    "thumb": "",
+    "hue": [
+      350,
+      280
+    ],
+    "description": "Descrizione breve del progetto.",
+    "credits": [
+      {
+        "label": "Regia",
+        "value": "Nome Cognome"
+      },
+      {
+        "label": "Fotografia",
+        "value": "Nome Cognome"
+      }
+    ]
+  },
+  {
+    "slug": "progetto-tre",
+    "title": "Progetto Tre",
+    "client": "Artista C",
+    "category": "Music",
+    "year": 2025,
+    "role": "Colorist",
+    "vimeoId": "",
+    "thumb": "",
+    "hue": [
+      265,
+      215
+    ],
+    "description": "Descrizione breve del progetto.",
+    "credits": [
+      {
+        "label": "Regia",
+        "value": "Nome Cognome"
+      }
+    ]
+  },
+  {
+    "slug": "progetto-quattro",
+    "title": "Progetto Quattro",
+    "client": "Brand D",
+    "category": "Film",
+    "year": 2024,
+    "role": "Colorist",
+    "vimeoId": "",
+    "thumb": "",
+    "hue": [
+      40,
+      15
+    ],
+    "description": "Descrizione breve del progetto.",
+    "credits": [
+      {
+        "label": "Regia",
+        "value": "Nome Cognome"
+      }
+    ]
+  },
+  {
+    "slug": "progetto-cinque",
+    "title": "Progetto Cinque",
+    "client": "Brand E",
+    "category": "Commercial",
+    "year": 2025,
+    "role": "Colorist",
+    "vimeoId": "",
+    "thumb": "",
+    "hue": [
+      150,
+      190
+    ],
+    "description": "Descrizione breve del progetto.",
+    "credits": [
+      {
+        "label": "Regia",
+        "value": "Nome Cognome"
+      }
+    ]
+  },
+  {
+    "slug": "progetto-sei",
+    "title": "Progetto Sei",
+    "client": "Brand F",
+    "category": "Fashion",
+    "year": 2024,
+    "role": "Colorist",
+    "vimeoId": "",
+    "thumb": "",
+    "hue": [
+      20,
+      340
+    ],
+    "description": "Descrizione breve del progetto.",
+    "credits": [
+      {
+        "label": "Regia",
+        "value": "Nome Cognome"
+      }
+    ]
+  },
+  {
+    "slug": "progetto-sette",
+    "title": "Progetto Sette",
+    "client": "Artista G",
+    "category": "Music",
+    "year": 2024,
+    "role": "Colorist",
+    "vimeoId": "",
+    "thumb": "",
+    "hue": [
+      215,
+      170
+    ],
+    "description": "Descrizione breve del progetto.",
+    "credits": [
+      {
+        "label": "Regia",
+        "value": "Nome Cognome"
+      }
+    ]
+  },
+  {
+    "slug": "progetto-otto",
+    "title": "Progetto Otto",
+    "client": "Produzione H",
+    "category": "Film",
+    "year": 2024,
+    "role": "Colorist",
+    "vimeoId": "",
+    "thumb": "",
+    "hue": [
+      300,
+      240
+    ],
+    "description": "Descrizione breve del progetto.",
+    "credits": [
+      {
+        "label": "Regia",
+        "value": "Nome Cognome"
+      }
+    ]
+  }
+]

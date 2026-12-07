@@ -1,0 +1,8 @@
+---
+layout: layouts/base.njk
+---
+{% from "components/typography.njk" import pageTitle %}
+<div class="container-wide">
+  {% if heading %}{{ pageTitle(heading) }}{% endif %}
+  {{ content | safe }}
+</div>

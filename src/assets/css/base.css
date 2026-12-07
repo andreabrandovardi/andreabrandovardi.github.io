@@ -1,0 +1,22 @@
+/* Stili di base degli elementi HTML */
+@layer base {
+  html {
+    @apply bg-ink text-paper antialiased;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply flex min-h-screen flex-col bg-surface font-sans font-light;
+  }
+
+  a:focus-visible,
+  button:focus-visible {
+    outline: 2px solid #ebebe8;
+    outline-offset: 4px;
+  }
+
+  ::selection {
+    background: #ebebe8;
+    color: #121212;
+  }
+}

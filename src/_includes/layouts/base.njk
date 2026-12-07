@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang }}">
+<head>
+  {% include "sections/head.njk" %}
+</head>
+<body>
+  <a href="#contenuto" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:bg-paper focus:px-3 focus:py-2 focus:text-ink">Vai al contenuto</a>
+
+  {% include "sections/header.njk" %}
+
+  <main id="contenuto" class="flex-1 pt-24 md:pt-28">
+    {{ content | safe }}
+  </main>
+
+  {% include "sections/footer.njk" %}
+
+  <script type="module" src="/assets/js/main.js"></script>
+</body>
+</html>

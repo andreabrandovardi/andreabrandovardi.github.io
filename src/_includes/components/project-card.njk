@@ -1,0 +1,13 @@
+{% from "components/media.njk" import thumb %}
+
+{% macro card(project, index) -%}
+<article class="card" data-category="{{ project.category }}" style="--i: {{ index }}">
+  <a href="/work/{{ project.slug }}/" class="group block">
+    <div class="aspect-video overflow-hidden bg-panel">{{ thumb(project) }}</div>
+    <div class="mt-3 flex items-baseline justify-between gap-4 text-sm">
+      <h2 class="font-normal">{{ project.title }}</h2>
+      <span class="text-mute">{{ project.category }}</span>
+    </div>
+  </a>
+</article>
+{%- endmacro %}

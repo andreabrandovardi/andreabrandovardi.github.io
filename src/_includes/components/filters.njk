@@ -1,0 +1,8 @@
+{% macro filterBar(categories) -%}
+<div class="mb-8 flex flex-wrap gap-x-6 gap-y-2" role="group" aria-label="Filtra per categoria">
+  <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">Show all</button>
+  {% for cat in categories %}
+    <button type="button" class="filter-btn" data-filter="{{ cat }}" aria-pressed="false">{{ cat }}</button>
+  {% endfor %}
+</div>
+{%- endmacro %}

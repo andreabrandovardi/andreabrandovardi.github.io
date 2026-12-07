@@ -1,0 +1,37 @@
+---
+layout: layouts/page.njk
+pagination:
+  data: projects
+  size: 1
+  alias: project
+permalink: "/work/{{ project.slug }}/"
+eleventyComputed:
+  title: "{{ project.title }}"
+  description: "{{ project.description }}"
+---
+{% from "components/media.njk" import frame %}
+{% from "components/lists.njk" import definitions %}
+{% from "components/typography.njk" import pageTitle %}
+{% from "components/pager.njk" import pager %}
+
+{% set i = pagination.pageNumber %}
+{% set prev = ({ href: pagination.previousPageHref, label: projects[i - 1].title } if pagination.previousPageHref else null) %}
+{% set next = ({ href: pagination.nextPageHref, label: projects[i + 1].title } if pagination.nextPageHref else null) %}
+{% set details = [
+  { label: "Cliente", value: project.client },
+  { label: "Anno", value: project.year },
+  { label: "Categoria", value: project.category },
+  { label: "Ruolo", value: project.role }
+] %}
+
+{{ frame(project.vimeoId, project.title, project.hue, "Video non ancora collegato (imposta vimeoId in projects.json)") }}
+
+<div class="mt-10 grid gap-10 md:grid-cols-3">
+  <div class="md:col-span-2">
+    {{ pageTitle(project.title) }}
+    <div class="text-flow"><p>{{ project.description }}</p></div>
+  </div>
+  <div class="self-start">{{ definitions(details.concat(project.credits)) }}</div>
+</div>
+
+{{ pager(prev, next) }}

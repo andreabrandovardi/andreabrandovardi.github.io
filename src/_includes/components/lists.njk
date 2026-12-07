@@ -1,0 +1,28 @@
+{# Lista etichetta/valore. rows = [{ label, value, href? }] oppure [{ label, links }] #}
+{% macro definitions(rows, textClass="text-sm") -%}
+<dl class="grid grid-cols-[auto,1fr] gap-x-8 gap-y-2 {{ textClass }}">
+  {% for r in rows %}
+  <dt class="text-mute">{{ r.label }}</dt>
+  <dd>
+    {% if r.links %}
+    <ul class="flex flex-wrap gap-x-6 gap-y-1">
+      {% for l in r.links %}
+      <li><a class="decoration-1 underline-offset-4 hover:text-mute" href="{{ l.url }}" target="_blank"
+          aria-label="{{ l.label }}" rel="noopener noreferrer"><i class="{{ l.icon }}" aria-hidden="true"></i></a></li>
+      {% endfor %}
+    </ul>
+    {% elif r.href %}
+    <a class="decoration-1 underline-offset-4 hover:text-mute" href="{{ r.href }}">{{ r.value }}</a>
+    {% else %}{{ r.value }}{% endif %}
+  </dd>
+  {% endfor %}
+</dl>
+{%- endmacro %}
+
+{# Piccolo elenco con titolo (servizi, clienti...) #}
+{% macro simpleList(title, items) -%}
+<div>
+  <h2 class="mb-3 text-mute">{{ title }}</h2>
+  <ul class="space-y-1">{% for i in items %}<li>{{ i }}</li>{% endfor %}</ul>
+</div>
+{%- endmacro %}

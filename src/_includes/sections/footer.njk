@@ -1,0 +1,17 @@
+<footer class="mt-24 border-t border-line bg-ink">
+  <div
+    class="container-wide flex flex-col gap-6 py-10 text-sm text-mute md:flex-row md:items-center md:justify-between">
+    <p>{{ site.role }}{% if site.location %} · {{ site.location }}{% endif %}</p>
+    <ul class="flex flex-wrap gap-6">
+      <li><a class="nav-link" href="mailto:{{ site.email }}">Email</a></li>
+      {% for s in socials %}
+      <li>
+        <a class="nav-link" href="{{ s.url }}" aria-label="{{ s.label }}" target="_blank" rel="noopener noreferrer">
+          <i class="{{ s.icon }}" aria-hidden="true"></i>
+        </a>
+      </li>
+      {% endfor %}
+    </ul>
+    <p>© {{ "" | year }} {{ site.name }}</p>
+  </div>
+</footer>

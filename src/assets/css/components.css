@@ -1,0 +1,28 @@
+/* Classi riutilizzabili del sito */
+@layer components {
+
+  /* Larghezza massima e margini laterali: usata da header, pagine e footer */
+  .container-wide {
+    @apply mx-auto w-full max-w-wide px-5 md:px-10;
+  }
+
+  .nav-link {
+    @apply text-sm text-mute transition-colors hover:text-paper;
+  }
+
+  .nav-link[aria-current="page"] {
+    @apply text-paper;
+  }
+
+  .filter-btn {
+    @apply text-sm text-mute transition-colors hover:text-paper;
+  }
+
+  .filter-btn[aria-pressed="true"] {
+    @apply text-paper underline decoration-1 underline-offset-8;
+  }
+
+  .text-flow p {
+    @apply mb-5 max-w-prose leading-relaxed text-paper/80;
+  }
+}
