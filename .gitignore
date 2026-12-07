@@ -1,25 +1,33 @@
+
 # Dependencies
 /node_modules/
 
-# Generated site and CSS
+# Generated website
 /dist/
+
+# Generated CSS
 /src/assets/css/style.css
 
-# Local environment and secrets
+# Environment variables and secrets
 .env
 .env.*
 !.env.example
 
-# Logs and caches
+# Logs
 npm-debug.log*
 yarn-debug.log*
 pnpm-debug.log*
+
+# Cache
 .cache/
 .eleventy-cache/
 
-# Operating systems and editors
+# Operating systems
 .DS_Store
 Thumbs.db
+
+# Editors and IDEs
 *.swp
 *.swo
 .idea/
+.vscode/
